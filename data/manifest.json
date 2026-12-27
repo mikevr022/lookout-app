@@ -1,0 +1,977 @@
+{
+ "generated": "2026-12-26T06:11:41.627Z",
+ "crime": [
+  {
+   "id": "auto-oaklandca-gov-ym6k-rx7a",
+   "file": "crime/auto-oaklandca-gov-ym6k-rx7a.json",
+   "updated": "2026-12-26T06:11:41.627Z",
+   "latest": "2026-12-20",
+   "incidents": 6058,
+   "windowDays": 365
+  },
+  {
+   "id": "baton-rouge-la",
+   "file": "crime/baton-rouge-la.json",
+   "updated": "2026-12-26T06:07:52.183Z",
+   "latest": "2026-12-23",
+   "incidents": 22359,
+   "windowDays": 365
+  },
+  {
+   "id": "cambridge-ma",
+   "file": "crime/cambridge-ma.json",
+   "updated": "2026-12-26T06:09:04.099Z",
+   "latest": "2026-11-30",
+   "incidents": 3778,
+   "windowDays": 365
+  },
+  {
+   "id": "chesterfield-va",
+   "file": "crime/chesterfield-va.json",
+   "updated": "2026-12-26T06:11:39.970Z",
+   "latest": "2026-12-25",
+   "incidents": 19318,
+   "windowDays": 365
+  },
+  {
+   "id": "chicago-il",
+   "file": "crime/chicago-il.json",
+   "updated": "2026-12-26T05:55:45.281Z",
+   "latest": "2026-12-17",
+   "incidents": 162413,
+   "windowDays": 365
+  },
+  {
+   "id": "cincinnati-oh",
+   "file": "crime/cincinnati-oh.json",
+   "updated": "2026-12-26T06:11:03.845Z",
+   "latest": "2026-12-21",
+   "incidents": 12845,
+   "windowDays": 365
+  },
+  {
+   "id": "cleveland-oh",
+   "file": "crime/cleveland-oh.json",
+   "updated": "2026-12-26T06:06:57.264Z",
+   "latest": "2026-12-25",
+   "incidents": 40881,
+   "windowDays": 365
+  },
+  {
+   "id": "colorado-springs-co",
+   "file": "crime/colorado-springs-co.json",
+   "updated": "2026-12-26T06:10:39.877Z",
+   "latest": "2026-12-24",
+   "incidents": 23527,
+   "windowDays": 365
+  },
+  {
+   "id": "dallas-tx",
+   "file": "crime/dallas-tx.json",
+   "updated": "2026-12-26T06:06:09.283Z",
+   "latest": "2026-12-24",
+   "incidents": 87389,
+   "windowDays": 365
+  },
+  {
+   "id": "detroit-mi",
+   "file": "crime/detroit-mi.json",
+   "updated": "2026-12-26T06:06:49.949Z",
+   "latest": "2026-12-25",
+   "incidents": 69655,
+   "windowDays": 365
+  },
+  {
+   "id": "kansas-city-mo",
+   "file": "crime/kansas-city-mo.json",
+   "updated": "2026-12-26T06:09:20.948Z",
+   "latest": "2026-12-21",
+   "incidents": 58264,
+   "windowDays": 365
+  },
+  {
+   "id": "los-angeles-ca",
+   "file": "crime/los-angeles-ca.json",
+   "updated": "2026-12-26T05:56:01.969Z",
+   "latest": "2026-12-12",
+   "incidents": 156073,
+   "windowDays": 365
+  },
+  {
+   "id": "mesa-az",
+   "file": "crime/mesa-az.json",
+   "updated": "2026-12-26T06:10:58.319Z",
+   "latest": "2026-12-24",
+   "incidents": 22666,
+   "windowDays": 365
+  },
+  {
+   "id": "montgomery-county-md",
+   "file": "crime/montgomery-county-md.json",
+   "updated": "2026-12-26T06:08:58.760Z",
+   "latest": "2026-12-24",
+   "incidents": 22233,
+   "windowDays": 365
+  },
+  {
+   "id": "nashville-tn",
+   "file": "crime/nashville-tn.json",
+   "updated": "2026-12-26T06:11:36.261Z",
+   "latest": "2026-12-25",
+   "incidents": 61079,
+   "windowDays": 365
+  },
+  {
+   "id": "new-york-ny",
+   "file": "crime/new-york-ny.json",
+   "updated": "2026-12-26T05:57:01.494Z",
+   "latest": "2026-09-30",
+   "incidents": 331236,
+   "windowDays": 365
+  },
+  {
+   "id": "philadelphia-pa",
+   "file": "crime/philadelphia-pa.json",
+   "updated": "2026-12-26T06:06:16.725Z",
+   "latest": "2026-12-25",
+   "incidents": 126785,
+   "windowDays": 365
+  },
+  {
+   "id": "pierce-county-wa",
+   "file": "crime/pierce-county-wa.json",
+   "updated": "2026-12-26T06:10:59.553Z",
+   "latest": "2026-11-30",
+   "incidents": 9793,
+   "windowDays": 365
+  },
+  {
+   "id": "prince-georges-county-md",
+   "file": "crime/prince-georges-county-md.json",
+   "updated": "2026-12-26T06:11:06.359Z",
+   "latest": "2026-12-10",
+   "incidents": 11726,
+   "windowDays": 365
+  },
+  {
+   "id": "san-francisco-ca",
+   "file": "crime/san-francisco-ca.json",
+   "updated": "2026-12-26T05:56:39.609Z",
+   "latest": "2026-12-23",
+   "incidents": 54757,
+   "windowDays": 365
+  },
+  {
+   "id": "seattle-wa",
+   "file": "crime/seattle-wa.json",
+   "updated": "2026-12-26T05:54:53.582Z",
+   "latest": "2026-12-24",
+   "incidents": 48866,
+   "windowDays": 365
+  },
+  {
+   "id": "tacoma-wa",
+   "file": "crime/tacoma-wa.json",
+   "updated": "2026-12-26T05:54:55.879Z",
+   "latest": "2026-12-24",
+   "incidents": 7340,
+   "windowDays": 365
+  },
+  {
+   "id": "washington-dc",
+   "file": "crime/washington-dc.json",
+   "updated": "2026-12-26T06:06:24.387Z",
+   "latest": "2026-12-25",
+   "incidents": 22965,
+   "windowDays": 365
+  }
+ ],
+ "enforcement": [
+  {
+   "id": "chicago-il-speed-cameras",
+   "file": "enforcement/chicago-il-speed-cameras.json",
+   "label": "Chicago speed camera violations, past 12 months.",
+   "bbox": {
+    "west": -87.835693359375,
+    "south": 41.65649719441145,
+    "east": -87.528076171875,
+    "north": 42.01665183556824
+   },
+   "updated": "2026-12-26T05:25:08.242Z",
+   "thresholds": {
+    "watch": 29657,
+    "high": 50156
+   }
+  },
+  {
+   "id": "montgomery-md-traffic",
+   "file": "enforcement/montgomery-md-traffic.json",
+   "label": "Montgomery County Police traffic violations, past 12 months.",
+   "bbox": {
+    "west": -77.84912109375,
+    "south": 38.505191402403554,
+    "east": -76.563720703125,
+    "north": 42.163403424223986
+   },
+   "updated": "2026-12-26T05:25:00.068Z",
+   "thresholds": {
+    "watch": 195,
+    "high": 438
+   }
+  },
+  {
+   "id": "opp-az-gilbert",
+   "file": "enforcement/opp-az-gilbert.json",
+   "label": "Gilbert, AZ police stops, 2008-2018. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -112.1484375,
+    "south": 33.201924189778936,
+    "east": -111.082763671875,
+    "north": 34.05265942137597
+   },
+   "updated": "2026-12-26T05:51:05.266Z",
+   "thresholds": {
+    "watch": 48.507511138916016,
+    "high": 282.1905212402344
+   }
+  },
+  {
+   "id": "opp-az-mesa",
+   "file": "enforcement/opp-az-mesa.json",
+   "label": "Mesa, AZ police stops, 2014-2019. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -113.0712890625,
+    "south": 33.275435412981615,
+    "east": -109.9951171875,
+    "north": 34.660322364818896
+   },
+   "updated": "2026-12-26T05:51:06.252Z",
+   "thresholds": {
+    "watch": 61.835723876953125,
+    "high": 180.26686096191406
+   }
+  },
+  {
+   "id": "opp-ca-bakersfield",
+   "file": "enforcement/opp-ca-bakersfield.json",
+   "label": "Bakersfield, CA police stops, 2008-2018. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -119.190673828125,
+    "south": 35.218697496328836,
+    "east": -118.7841796875,
+    "north": 35.442770925857666
+   },
+   "updated": "2026-12-26T05:51:07.413Z",
+   "thresholds": {
+    "watch": 62.70858383178711,
+    "high": 161.0220489501953
+   }
+  },
+  {
+   "id": "opp-ca-long-beach",
+   "file": "enforcement/opp-ca-long-beach.json",
+   "label": "Long Beach, CA police stops, 2008-2017. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -118.828125,
+    "south": 32.741082231501245,
+    "east": -117.235107421875,
+    "north": 34.75966612466249
+   },
+   "updated": "2026-12-26T05:51:09.898Z",
+   "thresholds": {
+    "watch": 72.20988464355469,
+    "high": 261.8358459472656
+   }
+  },
+  {
+   "id": "opp-ca-oakland",
+   "file": "enforcement/opp-ca-oakland.json",
+   "label": "Oakland, CA police stops, 2013-2017. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -122.332763671875,
+    "south": 37.709899354855146,
+    "east": -122.113037109375,
+    "north": 37.91820111976663
+   },
+   "updated": "2026-12-26T05:51:10.831Z",
+   "thresholds": {
+    "watch": 177.88832092285156,
+    "high": 553.4537353515625
+   }
+  },
+  {
+   "id": "opp-ca-san-bernardino",
+   "file": "enforcement/opp-ca-san-bernardino.json",
+   "label": "San Bernardino, CA police stops, 2011-2017. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -118.125,
+    "south": 32.71335535317753,
+    "east": -116.38916015625,
+    "north": 35.6126508187567
+   },
+   "updated": "2026-12-26T05:51:11.331Z",
+   "thresholds": {
+    "watch": 26,
+    "high": 92.22258758544922
+   }
+  },
+  {
+   "id": "opp-ca-san-francisco",
+   "file": "enforcement/opp-ca-san-francisco.json",
+   "label": "San Francisco, CA police stops, 2007-2016. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -123.486328125,
+    "south": 36.58024660149865,
+    "east": -121.0693359375,
+    "north": 39.69028059481801
+   },
+   "updated": "2026-12-26T05:51:15.999Z",
+   "thresholds": {
+    "watch": 91.2071762084961,
+    "high": 846.7733764648438
+   }
+  },
+  {
+   "id": "opp-ca-san-jose",
+   "file": "enforcement/opp-ca-san-jose.json",
+   "label": "San Jose, CA police stops, 2013-2018. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -122.332763671875,
+    "south": 36.5978891330702,
+    "east": -121.728515625,
+    "north": 37.57070524233114
+   },
+   "updated": "2026-12-26T05:51:17.016Z",
+   "thresholds": {
+    "watch": 96.5553207397461,
+    "high": 203.8147430419922
+   }
+  },
+  {
+   "id": "opp-ca-santa-ana",
+   "file": "enforcement/opp-ca-santa-ana.json",
+   "label": "Santa Ana, CA police stops, 2014-2018. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -117.9931640625,
+    "south": 33.61461929233377,
+    "east": -117.09228515625,
+    "north": 34.098159345215535
+   },
+   "updated": "2026-12-26T05:51:17.333Z",
+   "thresholds": {
+    "watch": 142.24429321289062,
+    "high": 330.86126708984375
+   }
+  },
+  {
+   "id": "opp-co-aurora",
+   "file": "enforcement/opp-co-aurora.json",
+   "label": "Aurora, CO police stops, 2012-2020. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -105.479736328125,
+    "south": 39.554883059924016,
+    "east": -104.666748046875,
+    "north": 40.01078714046552
+   },
+   "updated": "2026-12-26T05:51:18.711Z",
+   "thresholds": {
+    "watch": 129.2476806640625,
+    "high": 366.531982421875
+   }
+  },
+  {
+   "id": "opp-co-denver",
+   "file": "enforcement/opp-co-denver.json",
+   "label": "Denver, CO police stops, 2010-2018. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -105.205078125,
+    "south": 39.57182223734374,
+    "east": -104.61181640625,
+    "north": 39.9602803542957
+   },
+   "updated": "2026-12-26T05:51:25.447Z",
+   "thresholds": {
+    "watch": 495.876220703125,
+    "high": 1173.2513427734375
+   }
+  },
+  {
+   "id": "opp-ct-hartford",
+   "file": "enforcement/opp-ct-hartford.json",
+   "label": "Hartford, CT police stops, 2013-2016. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -72.916259765625,
+    "south": 41.55792157780418,
+    "east": -72.520751953125,
+    "north": 41.8122671435998
+   },
+   "updated": "2026-12-26T05:51:25.871Z",
+   "thresholds": {
+    "watch": 103.97135162353516,
+    "high": 219.42005920410156
+   }
+  },
+  {
+   "id": "opp-fl-saint-petersburg",
+   "file": "enforcement/opp-fl-saint-petersburg.json",
+   "label": "Saint Petersburg, FL police stops, 2010-2010. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -82.85888671875,
+    "south": 27.2936892248524,
+    "east": -82.100830078125,
+    "north": 28.56522549065466
+   },
+   "updated": "2026-12-26T05:51:31.818Z",
+   "thresholds": {
+    "watch": 195.7320556640625,
+    "high": 454.37799072265625
+   }
+  },
+  {
+   "id": "opp-ga-statewide",
+   "file": "enforcement/opp-ga-statewide.json",
+   "label": "Georgia State Patrol stops, 2012-2016. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -85.5615234375,
+    "south": 30.363396239603716,
+    "east": -80.83740234375,
+    "north": 34.99400375757575
+   },
+   "updated": "2026-12-26T05:40:29.889Z",
+   "thresholds": {
+    "watch": 26,
+    "high": 39
+   }
+  },
+  {
+   "id": "opp-id-idaho-falls",
+   "file": "enforcement/opp-id-idaho-falls.json",
+   "label": "Idaho Falls, ID police stops, 2008-2016. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -117.6416015625,
+    "south": 32.249974455863295,
+    "east": -73.685302734375,
+    "north": 48.246625590713826
+   },
+   "updated": "2026-12-26T05:51:32.500Z",
+   "thresholds": {
+    "watch": 26,
+    "high": 147.2071990966797
+   }
+  },
+  {
+   "id": "opp-il-chicago",
+   "file": "enforcement/opp-il-chicago.json",
+   "label": "Chicago, IL police stops, 2012-2020. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -88.43994140625,
+    "south": 41.35207214451294,
+    "east": -87.022705078125,
+    "north": 42.45588764197166
+   },
+   "updated": "2026-12-26T05:51:45.986Z",
+   "thresholds": {
+    "watch": 102.12189483642578,
+    "high": 385.7938232421875
+   }
+  },
+  {
+   "id": "opp-in-fort-wayne",
+   "file": "enforcement/opp-in-fort-wayne.json",
+   "label": "Fort Wayne, IN police stops, 2007-2017. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -85.31982421875,
+    "south": 40.98819156349393,
+    "east": -85.001220703125,
+    "north": 41.2034561920513
+   },
+   "updated": "2026-12-26T05:51:47.347Z",
+   "thresholds": {
+    "watch": 78.26786041259766,
+    "high": 198.69520568847656
+   }
+  },
+  {
+   "id": "opp-ks-wichita",
+   "file": "enforcement/opp-ks-wichita.json",
+   "label": "Wichita, KS police stops, 2006-2020. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -99.90966796875,
+    "south": 37.55328764595766,
+    "east": -97.1630859375,
+    "north": 38.45358870894137
+   },
+   "updated": "2026-12-26T05:51:52.998Z",
+   "thresholds": {
+    "watch": 118.8036880493164,
+    "high": 346.249755859375
+   }
+  },
+  {
+   "id": "opp-ky-louisville",
+   "file": "enforcement/opp-ky-louisville.json",
+   "label": "Louisville, KY police stops, 2015-2020. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -86.0009765625,
+    "south": 37.80544394934271,
+    "east": -84.26513671875,
+    "north": 38.35027253825765
+   },
+   "updated": "2026-12-26T05:51:54.042Z",
+   "thresholds": {
+    "watch": 34.4540901184082,
+    "high": 81.37029266357422
+   }
+  },
+  {
+   "id": "opp-ky-owensboro",
+   "file": "enforcement/opp-ky-owensboro.json",
+   "label": "Owensboro, KY police stops, 2015-2017. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -87.176513671875,
+    "south": 37.709899354855146,
+    "east": -87.044677734375,
+    "north": 37.78808138412047
+   },
+   "updated": "2026-12-26T05:51:54.189Z",
+   "thresholds": {
+    "watch": 87.93981170654297,
+    "high": 171.88235473632812
+   }
+  },
+  {
+   "id": "opp-mn-saint-paul",
+   "file": "enforcement/opp-mn-saint-paul.json",
+   "label": "Saint Paul, MN police stops, 2001-2016. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -93.2080078125,
+    "south": 44.894795764697875,
+    "east": -92.999267578125,
+    "north": 44.995882618165446
+   },
+   "updated": "2026-12-26T05:51:59.650Z",
+   "thresholds": {
+    "watch": 450.27642822265625,
+    "high": 733.2589721679688
+   }
+  },
+  {
+   "id": "opp-mt-statewide",
+   "file": "enforcement/opp-mt-statewide.json",
+   "label": "Montana Highway Patrol stops, 2009-2017. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -115.927734375,
+    "south": 44.637391234455855,
+    "east": -104.04052734375,
+    "north": 49.00905080938205
+   },
+   "updated": "2026-12-26T05:39:53.624Z",
+   "thresholds": {
+    "watch": 26,
+    "high": 39
+   }
+  },
+  {
+   "id": "opp-nd-grand-forks",
+   "file": "enforcement/opp-nd-grand-forks.json",
+   "label": "Grand Forks, ND police stops, 2007-2016. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -97.130126953125,
+    "south": 47.850030785458266,
+    "east": -97.00927734375,
+    "north": 47.98992166741417
+   },
+   "updated": "2026-12-26T05:52:00.641Z",
+   "thresholds": {
+    "watch": 109.91504669189453,
+    "high": 246.63375854492188
+   }
+  },
+  {
+   "id": "opp-nh-statewide",
+   "file": "enforcement/opp-nh-statewide.json",
+   "label": "New Hampshire State Police stops, 2014-2015. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -72.5537109375,
+    "south": 42.698585891698414,
+    "east": -70.751953125,
+    "north": 45.02695045318545
+   },
+   "updated": "2026-12-26T05:49:54.632Z",
+   "thresholds": {
+    "watch": 26.554527282714844,
+    "high": 102.20987701416016
+   }
+  },
+  {
+   "id": "opp-nj-camden",
+   "file": "enforcement/opp-nj-camden.json",
+   "label": "Camden, NJ police stops, 2013-2020. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -90.208740234375,
+    "south": 36.76529191711624,
+    "east": -70.927734375,
+    "north": 43.197167282501276
+   },
+   "updated": "2026-12-26T05:52:01.906Z",
+   "thresholds": {
+    "watch": 26,
+    "high": 322.41021728515625
+   }
+  },
+  {
+   "id": "opp-nv-henderson",
+   "file": "enforcement/opp-nv-henderson.json",
+   "label": "Henderson, NV police stops, 2011-2019. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -120.596923828125,
+    "south": 33.88865750124073,
+    "east": -105.260009765625,
+    "north": 40.97989806962013
+   },
+   "updated": "2026-12-26T05:52:02.630Z",
+   "thresholds": {
+    "watch": 26,
+    "high": 39
+   }
+  },
+  {
+   "id": "opp-ny-albany",
+   "file": "enforcement/opp-ny-albany.json",
+   "label": "Albany, NY police stops, 2008-2017. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -73.8720703125,
+    "south": 42.61779143282346,
+    "east": -73.729248046875,
+    "north": 42.90816007196053
+   },
+   "updated": "2026-12-26T05:52:03.198Z",
+   "thresholds": {
+    "watch": 66.42727661132812,
+    "high": 253.60415649414062
+   }
+  },
+  {
+   "id": "opp-oh-cincinnati",
+   "file": "enforcement/opp-oh-cincinnati.json",
+   "label": "Cincinnati, OH police stops, 2009-2018. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -92.340087890625,
+    "south": -84.55909894828987,
+    "east": 39.166259765625,
+    "north": 39.95185892663004
+   },
+   "updated": "2026-12-26T05:52:05.386Z",
+   "thresholds": {
+    "watch": 26,
+    "high": 148.37615966796875
+   }
+  },
+  {
+   "id": "opp-oh-columbus",
+   "file": "enforcement/opp-oh-columbus.json",
+   "label": "Columbus, OH police stops, 2012-2016. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -84.166259765625,
+    "south": 39.54641191968673,
+    "east": -82.452392578125,
+    "north": 40.605612058260164
+   },
+   "updated": "2026-12-26T05:52:06.138Z",
+   "thresholds": {
+    "watch": 50.83479309082031,
+    "high": 120.08219146728516
+   }
+  },
+  {
+   "id": "opp-oh-statewide",
+   "file": "enforcement/opp-oh-statewide.json",
+   "label": "Ohio State Highway Patrol stops, 2010-2017. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -89.31884765625,
+    "south": 37.78808138412047,
+    "east": -80.518798828125,
+    "north": 41.951319946796964
+   },
+   "updated": "2026-12-26T05:42:20.721Z",
+   "thresholds": {
+    "watch": 26,
+    "high": 72.77490234375
+   }
+  },
+  {
+   "id": "opp-ok-oklahoma-city",
+   "file": "enforcement/opp-ok-oklahoma-city.json",
+   "label": "Oklahoma City, OK police stops, 2011-2020. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -99.920654296875,
+    "south": 34.49750272138161,
+    "east": -94.625244140625,
+    "north": 36.447799129584794
+   },
+   "updated": "2026-12-26T05:52:11.744Z",
+   "thresholds": {
+    "watch": 30.25200843811035,
+    "high": 143.77291870117188
+   }
+  },
+  {
+   "id": "opp-ok-tulsa",
+   "file": "enforcement/opp-ok-tulsa.json",
+   "label": "Tulsa, OK police stops, 2009-2016. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -97.6025390625,
+    "south": 35.20972164522138,
+    "east": -95.4931640625,
+    "north": 36.5978891330702
+   },
+   "updated": "2026-12-26T05:52:14.075Z",
+   "thresholds": {
+    "watch": 98.28363800048828,
+    "high": 228.95335388183594
+   }
+  },
+  {
+   "id": "opp-pa-philadelphia",
+   "file": "enforcement/opp-pa-philadelphia.json",
+   "label": "Philadelphia, PA police stops, 2014-2018. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -75.2783203125,
+    "south": 39.87601941962115,
+    "east": -74.94873046875,
+    "north": 40.13689069534591
+   },
+   "updated": "2026-12-26T05:52:22.299Z",
+   "thresholds": {
+    "watch": 1350.7711181640625,
+    "high": 2331.62158203125
+   }
+  },
+  {
+   "id": "opp-tn-nashville",
+   "file": "enforcement/opp-tn-nashville.json",
+   "label": "Nashville, TN police stops, 2010-2019. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -97.415771484375,
+    "south": 33.51391942394942,
+    "east": -77.530517578125,
+    "north": 39.12153746241924
+   },
+   "updated": "2026-12-26T05:53:42.300Z",
+   "thresholds": {
+    "watch": 145.60128784179688,
+    "high": 825.7967529296875
+   }
+  },
+  {
+   "id": "opp-tx-arlington",
+   "file": "enforcement/opp-tx-arlington.json",
+   "label": "Arlington, TX police stops, 2016-2016. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -97.97607421875,
+    "south": 32.30570601389428,
+    "east": -95.2294921875,
+    "north": 33.30298618122412
+   },
+   "updated": "2026-12-26T05:53:43.062Z",
+   "thresholds": {
+    "watch": 561.3842163085938,
+    "high": 1138.7794189453125
+   }
+  },
+  {
+   "id": "opp-tx-houston",
+   "file": "enforcement/opp-tx-houston.json",
+   "label": "Houston, TX police stops, 2014-2020. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -100.65673828125,
+    "south": 28.333395169196443,
+    "east": -87.176513671875,
+    "north": 32.34284135639302
+   },
+   "updated": "2026-12-26T05:53:58.464Z",
+   "thresholds": {
+    "watch": 154.63565063476562,
+    "high": 391.412353515625
+   }
+  },
+  {
+   "id": "opp-tx-lubbock",
+   "file": "enforcement/opp-tx-lubbock.json",
+   "label": "Lubbock, TX police stops, 2008-2018. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -102.425537109375,
+    "south": 32.90726224488303,
+    "east": -101.22802734375,
+    "north": 34.19817309627723
+   },
+   "updated": "2026-12-26T05:54:00.181Z",
+   "thresholds": {
+    "watch": 183.67543029785156,
+    "high": 564.4318237304688
+   }
+  },
+  {
+   "id": "opp-tx-san-antonio",
+   "file": "enforcement/opp-tx-san-antonio.json",
+   "label": "San Antonio, TX police stops, 2012-2020. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -99.31640625,
+    "south": 28.748396571187385,
+    "east": -97.547607421875,
+    "north": 30.921076375384885
+   },
+   "updated": "2026-12-26T05:54:09.594Z",
+   "thresholds": {
+    "watch": 98.63986206054688,
+    "high": 277.20391845703125
+   }
+  },
+  {
+   "id": "opp-tx-statewide",
+   "file": "enforcement/opp-tx-statewide.json",
+   "label": "Texas Department of Public Safety stops, 2006-2016. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -106.63330078125,
+    "south": 25.859223554761392,
+    "east": -69.993896484375,
+    "north": 43.004647127794435
+   },
+   "updated": "2026-12-26T05:49:47.925Z",
+   "thresholds": {
+    "watch": 26,
+    "high": 52.52948760986328
+   }
+  },
+  {
+   "id": "opp-vt-burlington",
+   "file": "enforcement/opp-vt-burlington.json",
+   "label": "Burlington, VT police stops, 2012-2017. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -80.419921875,
+    "south": 41.327326320366225,
+    "east": -73.10302734375,
+    "north": 44.5278427984555
+   },
+   "updated": "2026-12-26T05:54:10.121Z",
+   "thresholds": {
+    "watch": 26,
+    "high": 89.52042388916016
+   }
+  },
+  {
+   "id": "opp-vt-statewide",
+   "file": "enforcement/opp-vt-statewide.json",
+   "label": "Vermont State Police stops, 2010-2015. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -73.948974609375,
+    "south": 41.55792157780418,
+    "east": -71.334228515625,
+    "north": 45.01141864227727
+   },
+   "updated": "2026-12-26T05:49:51.859Z",
+   "thresholds": {
+    "watch": 26,
+    "high": 39
+   }
+  },
+  {
+   "id": "opp-wa-seattle",
+   "file": "enforcement/opp-wa-seattle.json",
+   "label": "Seattle Police stops, 2006-2015. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -122.6953125,
+    "south": 46.86019101567025,
+    "east": -121.376953125,
+    "north": 48.11476663187631
+   },
+   "updated": "2026-12-26T05:26:55.909Z",
+   "thresholds": {
+    "watch": 63.32600784301758,
+    "high": 140.35763549804688
+   }
+  },
+  {
+   "id": "opp-wa-statewide",
+   "file": "enforcement/opp-wa-statewide.json",
+   "label": "Washington State Patrol stops, 2009-2018. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -124.595947265625,
+    "south": 45.55252525134013,
+    "east": -117.037353515625,
+    "north": 49.00184391797852
+   },
+   "updated": "2026-12-26T05:26:52.756Z",
+   "thresholds": {
+    "watch": 193.8626708984375,
+    "high": 754.9252319335938
+   }
+  },
+  {
+   "id": "opp-wa-tacoma",
+   "file": "enforcement/opp-wa-tacoma.json",
+   "label": "Tacoma Police stops, 2007-2017. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -122.87109375,
+    "south": 46.59661864884465,
+    "east": -120.487060546875,
+    "north": 47.86477395579224
+   },
+   "updated": "2026-12-26T05:26:57.662Z",
+   "thresholds": {
+    "watch": 101.5138931274414,
+    "high": 199.32728576660156
+   }
+  },
+  {
+   "id": "opp-wi-madison",
+   "file": "enforcement/opp-wi-madison.json",
+   "label": "Madison, WI police stops, 2007-2020. Stanford Open Policing Project.",
+   "bbox": {
+    "west": -89.769287109375,
+    "south": 38.985032786959074,
+    "east": -88.165283203125,
+    "north": 43.50075243569039
+   },
+   "updated": "2026-12-26T05:54:11.793Z",
+   "thresholds": {
+    "watch": 64.63627624511719,
+    "high": 303.91632080078125
+   }
+  }
+ ],
+ "discovered": [
+  {
+   "id": "auto-oaklandca-gov-ym6k-rx7a",
+   "name": "CrimeWatch Maps Past 90-Days",
+   "place": "data.oaklandca.gov",
+   "kind": "crime",
+   "type": "socrata",
+   "domain": "data.oaklandca.gov",
+   "dataset": "ym6k-rx7a",
+   "bbox": {
+    "south": 37.68464,
+    "north": 37.89599,
+    "west": -122.36331,
+    "east": -122.09613999999999
+   },
+   "tz": "America/Los_Angeles",
+   "homepage": "https://data.oaklandca.gov/d/ym6k-rx7a",
+   "attribution": "Oakland Police Department, CrimeWatch Maps Past 90-Days",
+   "verified": "2026-12-26",
+   "notes": "Found and validated automatically by the scout. Field mapping was inferred, not hand-checked.",
+   "dateField": "datetime",
+   "dateType": "floating",
+   "hour": {
+    "kind": "fromDate"
+   },
+   "coordType": "point",
+   "pointField": "location_1",
+   "labelFields": [
+    "crimetype",
+    "description"
+   ],
+   "auto": true
+  }
+ ]
+}

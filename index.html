@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+    <meta name="theme-color" content="#0b0f30" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/icon-48.png" type="image/png" sizes="48x48" />
+    <link rel="icon" href="./icons/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>Lookout</title>
+    <!--
+      The lock screen of a private test build. Same picture, type and colors as the app's
+      opening screen (src/app/styles.css, "blue hour"), so unlocking feels like one motion.
+      gate/pack.ts fills in the  and removes any line whose file is not in the build.
+    -->
+    <style id="lk-style">
+      @font-face { font-family: 'Big Shoulders Display'; font-weight: 800; font-display: swap; src: url(./assets/big-shoulders-display-latin-800-normal-BB7waQgE.woff2) format('woff2'); }
+      @font-face { font-family: 'Overpass'; font-weight: 400; font-display: swap; src: url(./assets/overpass-latin-400-normal-CKcfp52q.woff2) format('woff2'); }
+      @font-face { font-family: 'Overpass'; font-weight: 800; font-display: swap; src: url(./assets/overpass-latin-800-normal-DdZWk0PV.woff2) format('woff2'); }
+      :root {
+        --night: #0b0f30; --dusk: #141a45; --line: #323b85; --haze: #a6ace0; --moon: #f2f1ff; --tide: #5fe0c8; --on-tide: #062a2a; --ember: #ff5c52;
+        --safe-bottom: env(safe-area-inset-bottom, 0px);
+        color-scheme: dark;
+      }
+      * { box-sizing: border-box; }
+      html, body { height: 100%; margin: 0; }
+      body[data-gate] { background: var(--night); color: var(--moon); font: 400 17px/1.45 'Overpass', system-ui, -apple-system, 'Segoe UI', sans-serif; display: grid; align-items: end; overflow: hidden; }
+      .lk-art { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 4% 50%; }
+      .lk-shade { position: fixed; inset: 0; background: linear-gradient(180deg, rgb(11 15 48 / 0) 22%, rgb(11 15 48 / 0.9) 68%, rgb(11 15 48 / 0.97) 100%); }
+      .lk { position: relative; display: grid; gap: 14px; width: 100%; max-width: 440px; padding: 0 24px calc(var(--safe-bottom) + 28px); }
+      .lk h1 { margin: 0; font: 800 clamp(72px, 21vw, 132px)/0.84 'Big Shoulders Display', 'Overpass', system-ui, sans-serif; letter-spacing: 0.01em; }
+      .lk p { margin: 0; max-width: 32ch; }
+      .lk form { display: grid; gap: 12px; margin-top: 6px; }
+      .lk label[for] { font-weight: 800; font-size: 14px; color: var(--haze); }
+      .lk-field { display: flex; border: 1px solid var(--line); border-radius: 16px; background: rgb(15 20 56 / 0.93); }
+      .lk-field:focus-within { outline: 2px solid var(--tide); outline-offset: 2px; }
+      .lk-field input { flex: 1; min-width: 0; height: 54px; padding: 0 16px; border: 0; border-radius: 16px; background: none; color: inherit; font: inherit; outline: none; }
+      .lk-field button { padding: 0 16px; border: 0; background: none; color: var(--haze); font: inherit; font-size: 15px; cursor: pointer; border-radius: 16px; }
+      .lk-field button:focus-visible, .lk-go:focus-visible, .lk-keep input:focus-visible { outline: 2px solid var(--tide); outline-offset: 2px; }
+      .lk-keep { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 15px; color: var(--haze); }
+      .lk-keep input { width: 20px; height: 20px; accent-color: var(--tide); }
+      .lk-go { height: 54px; border: 0; border-radius: 16px; background: var(--tide); color: var(--on-tide); font: inherit; font-weight: 800; cursor: pointer; }
+      .lk-go:disabled { opacity: 0.6; cursor: default; }
+      #lk-err { min-height: 1.45em; color: var(--ember); font-size: 15px; }
+      /* A device that is already unlocked skips the form: show only the picture and the name. */
+      body[data-gate='busy'] form:not(.was-asked) { visibility: hidden; }
+      @media (min-width: 720px) { .lk { padding: 0 56px 56px; } }
+    </style>
+  </head>
+  <body data-gate="busy">
+    <img class="lk-art" src="./assets/hero-CEUkcLus.webp" alt="" />
+    <div class="lk-shade"></div>
+    <main class="lk">
+      <h1>Lookout</h1>
+      <p>Private test build. Enter the password to open it.</p>
+      <form id="lk-form" autocomplete="on">
+        <input type="text" name="username" value="Lookout test build" autocomplete="username" hidden />
+        <label for="lk-pass">Password</label>
+        <div class="lk-field">
+          <input id="lk-pass" name="password" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" required />
+          <button type="button" id="lk-show" aria-pressed="false">Show</button>
+        </div>
+        <label class="lk-keep"><input type="checkbox" id="lk-keep" checked /> Stay unlocked on this device</label>
+        <button type="submit" class="lk-go" id="lk-go" disabled>Open Lookout</button>
+        <p id="lk-err" role="alert"></p>
+      </form>
+    </main>
+    <noscript>Lookout needs JavaScript to open.</noscript>
+    <script type="module" src="./gate/gate.js"></script>
+  </body>
+</html>
